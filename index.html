@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SyaOtiLan</title>
+    <meta
+      name="description"
+      content="SyaOtiLan builds CUDA, LLM inference, and AI infrastructure projects from first principles."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="SyaOtiLan home">SyaOtiLan</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
+        <a href="https://github.com/SyaOtiLan">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CUDA · LLM Inference · AI Infrastructure</p>
+          <h1>Building systems projects from first principles.</h1>
+          <p class="lead">
+            I work on C++/CUDA, transformer inference, GPU kernels, KV cache,
+            and small AI-infra tools that make complex systems easier to inspect
+            and understand.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="https://github.com/SyaOtiLan/GPT2.cu">
+              View GPT2.cu
+            </a>
+            <a class="button secondary" href="https://zhuanlan.zhihu.com/p/2027774235276325692">
+              Read the write-up
+            </a>
+          </div>
+        </div>
+        <div class="terminal-card" aria-label="GPT2.cu sample output">
+          <div class="terminal-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <pre><code>$ ./build/gpt2_main --generate 8 --text "Hello, I am"
+input text: Hello, I am
+generated text: Hello, I am a little bit of a fan of the</code></pre>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Work</p>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-meta">
+              <span>C++</span>
+              <span>CUDA</span>
+              <span>LLM Inference</span>
+            </div>
+            <h3>GPT2.cu</h3>
+            <p>
+              Handwritten C++/CUDA GPT-2 inference with real Hugging Face
+              weights, greedy generation, prefill/decode, and KV cache.
+            </p>
+            <dl class="metrics">
+              <div>
+                <dt>Speedup</dt>
+                <dd>2.536x</dd>
+              </div>
+              <div>
+                <dt>Path</dt>
+                <dd>KV cache</dd>
+              </div>
+              <div>
+                <dt>Runtime</dt>
+                <dd>FP32</dd>
+              </div>
+            </dl>
+            <div class="card-links">
+              <a href="https://github.com/SyaOtiLan/GPT2.cu">Repository</a>
+              <a href="https://zhuanlan.zhihu.com/p/2027774235276325692">Chinese write-up</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Python</span>
+              <span>GitHub Issues</span>
+              <span>LLM Triage</span>
+            </div>
+            <h3>IssueRadar</h3>
+            <p>
+              A CLI-first MVP that watches GitHub issues, applies deterministic
+              filters, asks an LLM for fit analysis, and renders a daily digest.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/SyaOtiLan/IssueRadar">Repository</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Agent</span>
+              <span>Context</span>
+              <span>Workflow</span>
+            </div>
+            <h3>ContextOS</h3>
+            <p>
+              An experimental personal context system for organizing project
+              memory, technical notes, and agent workflows without turning them
+              into a public diary.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/SyaOtiLan/context-os">Repository</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="writing" class="section split">
+        <div>
+          <p class="eyebrow">Writing</p>
+          <h2>Technical Notes</h2>
+        </div>
+        <a class="writing-card" href="https://zhuanlan.zhihu.com/p/2027774235276325692">
+          <span>Zhihu</span>
+          <strong>从零手写 CUDA GPT-2 推理：从 full recompute 到 KV cache</strong>
+          <p>
+            A long-form write-up about building GPT-2 inference in C++/CUDA,
+            loading Hugging Face weights, and moving from naive generation to KV cache.
+          </p>
+        </a>
+      </section>
+
+      <section class="section focus-section">
+        <p class="eyebrow">Focus</p>
+        <div class="tag-list" aria-label="Technical focus areas">
+          <span>CUDA</span>
+          <span>C++</span>
+          <span>GPU kernels</span>
+          <span>Transformer inference</span>
+          <span>KV cache</span>
+          <span>vLLM</span>
+          <span>AI agents</span>
+          <span>Open source tooling</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 SyaOtiLan</span>
+      <a href="https://github.com/SyaOtiLan">github.com/SyaOtiLan</a>
+    </footer>
+  </body>
+</html>
